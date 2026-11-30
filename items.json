@@ -773,7 +773,7 @@
       "id": 57,
       "brand": "Satisfy",
       "title": "Brown MothTech Muscle Tank Top",
-      "price": 140,
+      "price": 180,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -785,7 +785,8 @@
       "variants": [],
       "availability": "available",
       "altUrl": "https://www.revolve.com/satisfy-mothtech-muscle-tee-in-sun-bleached-rain-drum-glitter/dp/SATR-MS39/",
-      "altRetailer": "revolve.com"
+      "altRetailer": "revolve.com",
+      "urlSoldOut": true
     },
     {
       "id": 61,
@@ -1129,9 +1130,10 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out",
+      "availability": "available",
       "altUrl": "https://www.dillards.com/p/polo-ralph-lauren-turtleneck-fleece-sweatshirt/522443901",
-      "altRetailer": "dillards.com"
+      "altRetailer": "dillards.com",
+      "urlSoldOut": true
     },
     {
       "id": 83,
@@ -1211,9 +1213,10 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out",
+      "availability": "available",
       "altUrl": "https://www.neimanmarcus.com/p/polo-ralph-lauren-cow-leather-lth-prod291430145",
-      "altRetailer": "neimanmarcus.com"
+      "altRetailer": "neimanmarcus.com",
+      "urlSoldOut": true
     },
     {
       "id": 88,
