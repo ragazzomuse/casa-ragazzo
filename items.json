@@ -1207,7 +1207,9 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "sold_out",
+      "altUrl": "https://www.neimanmarcus.com/p/polo-ralph-lauren-cow-leather-lth-prod291430145",
+      "altRetailer": "neimanmarcus.com"
     },
     {
       "id": 88,
