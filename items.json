@@ -882,7 +882,9 @@
       "retailer": "pleasuresnow.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "available",
+      "altUrl": "https://www.nordstrom.com/s/pleasures-studded-belt/9115488",
+      "altRetailer": "nordstrom.com"
     },
     {
       "id": 67,
