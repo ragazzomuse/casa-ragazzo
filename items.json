@@ -773,7 +773,7 @@
       "id": 57,
       "brand": "Satisfy",
       "title": "Brown MothTech Muscle Tank Top",
-      "price": 140,
+      "price": 180,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -783,7 +783,7 @@
       "retailer": "ssense.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out",
+      "availability": "available",
       "altUrl": "https://www.revolve.com/satisfy-mothtech-muscle-tee-in-sun-bleached-rain-drum-glitter/dp/SATR-MS39/",
       "altRetailer": "revolve.com",
       "urlSoldOut": true
@@ -924,7 +924,7 @@
     },
     {
       "id": 71,
-      "brand": "Nécessaire",
+      "brand": "N\u00e9cessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 121,
       "currency": "USD",
@@ -1213,7 +1213,7 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out",
+      "availability": "available",
       "altUrl": "https://www.neimanmarcus.com/p/polo-ralph-lauren-cow-leather-lth-prod291430145",
       "altRetailer": "neimanmarcus.com",
       "urlSoldOut": true
@@ -1481,7 +1481,7 @@
     },
     {
       "id": 108,
-      "brand": "ÚCHÈ",
+      "brand": "\u00daCH\u00c8",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1529,7 +1529,7 @@
     },
     {
       "id": 111,
-      "brand": "Manière De Voir",
+      "brand": "Mani\u00e8re De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
