@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "count": 87,
   "items": [
     {
@@ -327,7 +327,7 @@
       "id": 16,
       "brand": "Krys Vinczi",
       "title": "Blueprint Knit T-Shirt",
-      "price": 141,
+      "price": 140,
       "currency": "USD",
       "size": "Small",
       "category": "Clothing",
@@ -767,7 +767,8 @@
       "url": "https://www.maisonmargiela.com/en-us/link-big-chain-choker-SM2UU0043P9426771.html",
       "retailer": "maisonmargiela.com",
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [],
+      "availability": "sold_out"
     },
     {
       "id": 57,
@@ -1000,7 +1001,7 @@
       "retailer": "abercrombie.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "available"
     },
     {
       "id": 77,
@@ -1088,7 +1089,7 @@
       "id": 80,
       "brand": "LUFIAN",
       "title": "Moy Men's Goose Down Puffer Jacket - Green",
-      "price": 287,
+      "price": 322,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1187,7 +1188,7 @@
       "id": 86,
       "brand": "Polo Ralph Lauren",
       "title": "The RL Fleece Relaxed Fit Sweatshirt - Polo Black",
-      "price": 150,
+      "price": 114.99,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1466,7 +1467,7 @@
       "id": 107,
       "brand": "Jacquemus",
       "title": "Les Tongs Croc Embossed Water Repellent Flip Flop - Pale Yellow 205",
-      "price": 390,
+      "price": 292.5,
       "currency": "USD",
       "size": "8 US / 41 EU",
       "category": "Footwear",
@@ -1499,7 +1500,7 @@
       "id": 109,
       "brand": "TwoJeys",
       "title": "Icon Lab Anthracite Hoodie",
-      "price": 153,
+      "price": 170,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1515,7 +1516,7 @@
       "id": 110,
       "brand": "TwoJeys",
       "title": "Studded Zipper Full-Zip Hoodie - Red",
-      "price": 144,
+      "price": 180,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
