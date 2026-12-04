@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "count": 87,
   "items": [
     {
@@ -632,7 +632,7 @@
       "id": 29,
       "brand": "Studio A Home",
       "title": "Saddle Table - Natural Iron",
-      "price": 787.07,
+      "price": 786.68,
       "currency": "USD",
       "size": "",
       "category": "Home",
@@ -707,7 +707,8 @@
       "url": "https://vondutch.com/products/von-dutch-x-i-am-gia-boots",
       "retailer": "vondutch.com",
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [],
+      "soldOut": true
     },
     {
       "id": 53,
@@ -1001,7 +1002,8 @@
       "retailer": "abercrombie.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available"
+      "availability": "available",
+      "soldOut": true
     },
     {
       "id": 77,
@@ -1089,7 +1091,7 @@
       "id": 80,
       "brand": "LUFIAN",
       "title": "Moy Men's Goose Down Puffer Jacket - Green",
-      "price": 322,
+      "price": 287,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1467,7 +1469,7 @@
       "id": 107,
       "brand": "Jacquemus",
       "title": "Les Tongs Croc Embossed Water Repellent Flip Flop - Pale Yellow 205",
-      "price": 292.5,
+      "price": 390,
       "currency": "USD",
       "size": "8 US / 41 EU",
       "category": "Footwear",
