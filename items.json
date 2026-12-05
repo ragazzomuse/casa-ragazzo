@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "count": 87,
   "items": [
     {
@@ -992,7 +992,7 @@
       "id": 76,
       "brand": "Abercrombie & Fitch",
       "title": "Essential Ultra Baggy Open-Hem Sweatpant - Dark Heather Gray",
-      "price": 56.25,
+      "price": 75,
       "currency": "USD",
       "size": "XS Regular",
       "category": "Clothing",
@@ -1002,8 +1002,7 @@
       "retailer": "abercrombie.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available",
-      "soldOut": true
+      "availability": "available"
     },
     {
       "id": 77,
@@ -1469,7 +1468,7 @@
       "id": 107,
       "brand": "Jacquemus",
       "title": "Les Tongs Croc Embossed Water Repellent Flip Flop - Pale Yellow 205",
-      "price": 390,
+      "price": 292.5,
       "currency": "USD",
       "size": "8 US / 41 EU",
       "category": "Footwear",
