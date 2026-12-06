@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "count": 87,
+  "count": 102,
   "items": [
     {
       "id": 11,
@@ -840,7 +840,8 @@
       "url": "https://www.academy.com/p/nike-tempo-waistpack-164153062",
       "retailer": "academy.com",
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [],
+      "availability": "sold_out"
     },
     {
       "id": 63,
@@ -1118,7 +1119,7 @@
       "id": 83,
       "brand": "Polo Ralph Lauren",
       "title": "Relaxed Fit Big Pony Sweatshirt - Polo Black",
-      "price": 198,
+      "price": 99.99,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
