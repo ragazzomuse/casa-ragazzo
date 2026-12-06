@@ -1728,6 +1728,22 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 124,
+      "brand": "Maison Margiela",
+      "title": "Heel-less Western Boots - Black",
+      "price": 2490,
+      "currency": "USD",
+      "size": "41",
+      "category": "Footwear",
+      "subcategory": "Boots",
+      "image": "https://www.maisonmargiela.com/dw/image/v2/BGQL_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw9c1e07a2/images/large/S97WW0065_P7677_T8013_F.webp",
+      "url": "https://www.maisonmargiela.com/en-us/heel-less-western-boots-S97WW0065P7677T8013.html",
+      "retailer": "maisonmargiela.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
