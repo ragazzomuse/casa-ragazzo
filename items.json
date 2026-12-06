@@ -989,42 +989,19 @@
       "availability": "available"
     },
     {
-      "id": 76,
-      "brand": "Abercrombie & Fitch",
-      "title": "Essential Ultra Baggy Open-Hem Sweatpant - Dark Heather Gray",
-      "price": 75,
-      "currency": "USD",
-      "size": "XS Regular",
-      "category": "Clothing",
-      "subcategory": "Bottoms",
-      "image": "https://img.abercrombie.com/is/image/anf/KIC_134-6125-00183-132_prod1?wid=1500&hei=1929",
-      "url": "https://www.abercrombie.com/shop/us/p/essential-ultra-baggy-sweatpant-63199327?categoryId=6570710&faceout=model&seq=10&gridProductPosition=1",
-      "retailer": "abercrombie.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available"
-    },
-    {
       "id": 77,
       "brand": "Abercrombie & Fitch",
       "title": "Essential Straight Open-Hem Sweatpant",
-      "price": 45,
+      "price": 60,
       "currency": "USD",
       "size": "XS Regular",
       "category": "Clothing",
       "subcategory": "Bottoms",
-      "image": "https://img.abercrombie.com/is/image/anf/KIC_134-6078-00164-900_prod1?wid=1500&hei=1929",
+      "image": "https://img.abercrombie.com/is/image/anf/KIC_134-6055-00162-136_prod1?wid=1500&hei=1929",
       "url": "https://www.abercrombie.com/shop/us/p/essential-straight-open-hem-sweatpant-63199328?categoryId=6570710&faceout=model&seq=04&gridProductPosition=3",
       "retailer": "abercrombie.com",
       "variantLabel": "Colour",
       "variants": [
-        {
-          "label": "Black",
-          "price": 45,
-          "images": [
-            "https://img.abercrombie.com/is/image/anf/KIC_134-6078-00164-900_prod1?wid=1500&hei=1929"
-          ]
-        },
         {
           "label": "Cool Gray",
           "price": 75,
