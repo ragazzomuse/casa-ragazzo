@@ -1553,6 +1553,22 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 114,
+      "brand": "Sabre Paris",
+      "title": "Loft Vintage 20-Piece Cutlery Set - Stainless Steel",
+      "price": 290,
+      "currency": "USD",
+      "size": "",
+      "category": "Home",
+      "subcategory": "Kitchen & Dining",
+      "image": "https://cdn.shopify.com/s/files/1/0722/0920/3474/files/2376-044-0727-1.jpg?v=1792516097",
+      "url": "https://us.sabre-paris.com/products/loft-vintage-stainless-steel-20-pieces-cutlery-set_2376-044-0727",
+      "retailer": "us.sabre-paris.com",
+      "variantLabel": "Finish",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
