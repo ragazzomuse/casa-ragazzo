@@ -1760,6 +1760,22 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 126,
+      "brand": "Diesel",
+      "title": "W-Victor Shaggy Winter Jacket - Medium Blue",
+      "price": 417,
+      "currency": "USD",
+      "size": "S",
+      "category": "Clothing",
+      "subcategory": "Outerwear",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw82cba76d/images/large/A22786_0SIBR_81E_I.jpg",
+      "url": "https://diesel.com/en-us/outerwear-%26-jackets/w-victor-blue/A227860SIBR81E.html",
+      "retailer": "diesel.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
