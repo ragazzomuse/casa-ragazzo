@@ -1776,6 +1776,22 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 127,
+      "brand": "Diesel",
+      "title": "J-Blink-WRD Nylon Jacket - Black/White",
+      "price": 450,
+      "currency": "USD",
+      "size": "XS",
+      "category": "Clothing",
+      "subcategory": "Outerwear",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwd1a3bb39/images/large/A19442_0PDAI_9XX_I.jpg",
+      "url": "https://diesel.com/en-us/jackets/j-blink-wrd-multicolor/A194420PDAI9XX.html",
+      "retailer": "diesel.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
