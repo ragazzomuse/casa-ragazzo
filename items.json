@@ -1744,6 +1744,22 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 125,
+      "brand": "Diesel",
+      "title": "J-Distem Upcycled Felted Jacket - Grey",
+      "price": 645,
+      "currency": "USD",
+      "size": "S",
+      "category": "Clothing",
+      "subcategory": "Outerwear",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw6c054cdc/images/large/A25790_0AIKI_93R_I.jpg",
+      "url": "https://diesel.com/en-us/jackets/j-distem-grey/A257900AIKI93R.html",
+      "retailer": "diesel.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
