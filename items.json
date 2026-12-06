@@ -1681,6 +1681,53 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 122,
+      "brand": "Diesel",
+      "title": "T-Nots-LS Long-Sleeve T-Shirt",
+      "price": 175,
+      "currency": "USD",
+      "size": "XS",
+      "category": "Clothing",
+      "subcategory": "Tees",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_93R_I.jpg",
+      "url": "https://diesel.com/en-us/tshirts/t-nots-ls-grey/A252980EFBF93R.html",
+      "retailer": "diesel.com",
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "label": "Dark Grey",
+          "price": 175,
+          "images": [
+            "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_93R_I.jpg"
+          ]
+        },
+        {
+          "label": "White",
+          "price": 175,
+          "images": [
+            "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_1AY_I.jpg"
+          ]
+        }
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 123,
+      "brand": "Diesel",
+      "title": "Relaxed Jeans 1980 D-Eeper - Medium Blue",
+      "price": 595,
+      "currency": "USD",
+      "size": "28x32",
+      "category": "Clothing",
+      "subcategory": "Bottoms",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwf2f3fddd/images/large/A15795_068YM_01_I.jpg",
+      "url": "https://diesel.com/en-us/relaxed/relaxed-jeans-1980-d-eeper-068ym-blue/A15795068YM01.html",
+      "retailer": "diesel.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
