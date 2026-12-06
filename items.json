@@ -1569,6 +1569,38 @@
       "variantLabel": "Finish",
       "variants": [],
       "availability": "available"
+    },
+    {
+      "id": 115,
+      "brand": "Adidas",
+      "title": "Adicolor SST Cotton Twill Track Pant - Khaki Three",
+      "price": 42,
+      "currency": "USD",
+      "size": "XSTP",
+      "category": "Clothing",
+      "subcategory": "Bottoms",
+      "image": "https://assets.adidas.com/images/w_1200,f_auto,q_auto/8bfeb64d176d4e43a9e94f771b55697d_9366/ADICOLOR_SST_COTTON_TWILL_TRACK_PANT_Beige_LD4613_01_laydown.jpg",
+      "url": "https://www.adidas.com/us/adicolor-sst-cotton-twill-track-pant/LD4613.html",
+      "retailer": "adidas.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
+    },
+    {
+      "id": 116,
+      "brand": "Adidas",
+      "title": "Firebird Adicolor Denim Jeans - Blue",
+      "price": 66,
+      "currency": "USD",
+      "size": "28",
+      "category": "Clothing",
+      "subcategory": "Bottoms",
+      "image": "https://assets.adidas.com/images/w_1200,f_auto,q_auto/062ed2e8ba50481dbb6bba2250a2c3c3_9366/Firebird_Adicolor_Denim_Jeans_Mid-Rise_Straight_Leg_Blue_KS6924_HM5.jpg",
+      "url": "https://www.adidas.com/us/firebird-adicolor-denim-jeans-mid-rise-straight-leg/KS6924.html",
+      "retailer": "adidas.com",
+      "variantLabel": "Colour",
+      "variants": [],
+      "availability": "available"
     }
   ]
 }
