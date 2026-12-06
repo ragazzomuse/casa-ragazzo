@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "count": 87,
   "items": [
     {
@@ -708,7 +708,7 @@
       "retailer": "vondutch.com",
       "variantLabel": "Colour",
       "variants": [],
-      "soldOut": true
+      "availability": "sold_out"
     },
     {
       "id": 53,
