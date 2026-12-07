@@ -794,7 +794,7 @@
       "id": 61,
       "brand": "Nike",
       "title": "Tempo Waistpack",
-      "price": 24,
+      "price": 30,
       "currency": "USD",
       "size": "One size",
       "category": "Bags",
@@ -806,21 +806,21 @@
       "variants": [
         {
           "label": "Black/Silver",
-          "price": 24,
+          "price": 30,
           "images": [
             "https://academy.scene7.com/is/image/academy/21472696?$pdp-zoom$"
           ]
         },
         {
           "label": "Light Blue/Light Green",
-          "price": 24,
+          "price": 30,
           "images": [
             "https://academy.scene7.com/is/image/academy/21735345?$pdp-zoom$"
           ]
         },
         {
           "label": "Turquoise/White",
-          "price": 24,
+          "price": 30,
           "images": [
             "https://academy.scene7.com/is/image/academy/21472698?$pdp-zoom$"
           ]
@@ -993,7 +993,7 @@
       "id": 77,
       "brand": "Abercrombie & Fitch",
       "title": "Essential Straight Open-Hem Sweatpant",
-      "price": 60,
+      "price": 45,
       "currency": "USD",
       "size": "XS Regular",
       "category": "Clothing",
@@ -1005,35 +1005,35 @@
       "variants": [
         {
           "label": "Cool Gray",
-          "price": 75,
+          "price": 56.25,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6055-00162-136_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Dark Brown",
-          "price": 60,
+          "price": 45,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6116-00167-420_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Navy",
-          "price": 60,
+          "price": 45,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6092-00165-200_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Dark Spruce",
-          "price": 60,
+          "price": 45,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6122-00174-300_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Washed Black",
-          "price": 75,
+          "price": 56.25,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6121-00184-903_prod1?wid=1500&hei=1929"
           ]
