@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "count": 102,
   "items": [
     {
@@ -647,7 +647,7 @@
       "id": 4,
       "brand": "The Citizenry",
       "title": "Stonewashed Linen Sheet Set",
-      "price": 299,
+      "price": 399,
       "currency": "USD",
       "size": "King",
       "category": "Home",
@@ -744,7 +744,7 @@
       "id": 55,
       "brand": "Jean Paul Gaultier",
       "title": "Beige 'The Face' T-shirt",
-      "price": 308,
+      "price": 281,
       "currency": "USD",
       "size": "XS & S",
       "category": "Clothing",
@@ -825,7 +825,8 @@
             "https://academy.scene7.com/is/image/academy/21472698?$pdp-zoom$"
           ]
         }
-      ]
+      ],
+      "availability": "sold_out"
     },
     {
       "id": 62,
@@ -927,7 +928,7 @@
     },
     {
       "id": 71,
-      "brand": "Nécessaire",
+      "brand": "N\u00e9cessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1005,42 +1006,42 @@
       "variants": [
         {
           "label": "Cool Gray",
-          "price": 56.25,
+          "price": 75,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6055-00162-136_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Dark Brown",
-          "price": 45,
+          "price": 60,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6116-00167-420_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Navy",
-          "price": 45,
+          "price": 60,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6092-00165-200_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Dark Spruce",
-          "price": 45,
+          "price": 42,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6122-00174-300_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Washed Black",
-          "price": 56.25,
+          "price": 52.5,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-6121-00184-903_prod1?wid=1500&hei=1929"
           ]
         },
         {
           "label": "Fawn",
-          "price": 60,
+          "price": 48,
           "images": [
             "https://img.abercrombie.com/is/image/anf/KIC_134-26000-00179-400_prod1?wid=1500&hei=1929"
           ]
@@ -1068,7 +1069,7 @@
       "id": 80,
       "brand": "LUFIAN",
       "title": "Moy Men's Goose Down Puffer Jacket - Green",
-      "price": 322,
+      "price": 287,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1461,7 +1462,7 @@
     },
     {
       "id": 108,
-      "brand": "ÚCHÈ",
+      "brand": "\u00daCH\u00c8",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1509,7 +1510,7 @@
     },
     {
       "id": 111,
-      "brand": "Manière De Voir",
+      "brand": "Mani\u00e8re De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1601,7 +1602,7 @@
       "retailer": "adidas.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available"
+      "availability": "sold_out"
     },
     {
       "id": 117,
