@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "count": 102,
   "items": [
     {
@@ -928,7 +928,7 @@
     },
     {
       "id": 71,
-      "brand": "Nécessaire",
+      "brand": "N\u00e9cessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1130,7 +1130,7 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "available"
     },
     {
       "id": 84,
@@ -1462,7 +1462,7 @@
     },
     {
       "id": 108,
-      "brand": "ÚCHÈ",
+      "brand": "\u00daCH\u00c8",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1510,7 +1510,7 @@
     },
     {
       "id": 111,
-      "brand": "Manière De Voir",
+      "brand": "Mani\u00e8re De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1703,7 +1703,7 @@
       "id": 123,
       "brand": "Diesel",
       "title": "Relaxed Jeans 1980 D-Eeper - Medium Blue",
-      "price": 595,
+      "price": 510,
       "currency": "USD",
       "size": "28x32",
       "category": "Clothing",
