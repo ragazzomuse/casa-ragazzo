@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "count": 102,
   "items": [
     {
@@ -321,7 +321,8 @@
       "url": "https://www.kartikresearch.com/collections/pants/products/upcycled-denim-trouser-3",
       "retailer": "kartikresearch.com",
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [],
+      "availability": "sold_out"
     },
     {
       "id": 16,
@@ -388,7 +389,7 @@
       "id": 12,
       "brand": "Maria Farro",
       "title": "LEX Flip Flop - Dark Brown",
-      "price": 148,
+      "price": 145,
       "currency": "USD",
       "size": "41",
       "category": "Footwear",
@@ -508,7 +509,7 @@
       "id": 28,
       "brand": "Rocco",
       "title": "The Super Smart Fridge - Brown",
-      "price": 1995,
+      "price": 1695,
       "currency": "USD",
       "size": "",
       "category": "Home",
@@ -928,7 +929,7 @@
     },
     {
       "id": 71,
-      "brand": "N\u00e9cessaire",
+      "brand": "Nécessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1111,7 +1112,7 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available",
+      "availability": "sold_out",
       "altUrl": "https://www.dillards.com/p/polo-ralph-lauren-turtleneck-fleece-sweatshirt/522443901",
       "altRetailer": "dillards.com",
       "urlSoldOut": true
@@ -1130,7 +1131,7 @@
       "retailer": "ralphlauren.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available"
+      "availability": "sold_out"
     },
     {
       "id": 84,
@@ -1462,7 +1463,7 @@
     },
     {
       "id": 108,
-      "brand": "\u00daCH\u00c8",
+      "brand": "ÚCHÈ",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1510,7 +1511,7 @@
     },
     {
       "id": 111,
-      "brand": "Mani\u00e8re De Voir",
+      "brand": "Manière De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1586,13 +1587,13 @@
       "retailer": "adidas.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available"
+      "availability": "sold_out"
     },
     {
       "id": 117,
       "brand": "Krys Vinczi",
       "title": "Community Muscle Top",
-      "price": 86,
+      "price": 85,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1608,7 +1609,7 @@
       "id": 118,
       "brand": "Krys Vinczi",
       "title": "Eisgrau Knit Tank Top",
-      "price": 116,
+      "price": 115,
       "currency": "USD",
       "size": "S",
       "category": "Clothing",
@@ -1624,7 +1625,7 @@
       "id": 119,
       "brand": "Krys Vinczi",
       "title": "Elite Sport T-Shirt",
-      "price": 116,
+      "price": 115,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1640,7 +1641,7 @@
       "id": 120,
       "brand": "Krys Vinczi",
       "title": "Grafitti Denim Jacket",
-      "price": 219,
+      "price": 218,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
