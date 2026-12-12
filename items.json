@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "count": 102,
   "items": [
     {
@@ -745,7 +745,7 @@
       "id": 55,
       "brand": "Jean Paul Gaultier",
       "title": "Beige 'The Face' T-shirt",
-      "price": 281,
+      "price": 270,
       "currency": "USD",
       "size": "XS & S",
       "category": "Clothing",
@@ -1086,7 +1086,7 @@
       "id": 81,
       "brand": "Polo Ralph Lauren",
       "title": "Whitman Relaxed Fit Corduroy Pant - Golden Brown",
-      "price": 198,
+      "price": 139.99,
       "currency": "USD",
       "size": "28x30",
       "category": "Clothing",
