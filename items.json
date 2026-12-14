@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "count": 102,
  "items": [
   {
@@ -46,7 +46,8 @@
    "url": "https://www.birkenstock.com/us/boston-suede-leather/bostonrivet-suedeprint-suedeleather-S005628-eva-w_12429.html",
    "retailer": "birkenstock.com",
    "variantLabel": "Colour",
-   "variants": []
+   "variants": [],
+   "availability": "sold_out"
   },
   {
    "id": 47,
@@ -383,7 +384,7 @@
    "retailer": "mariafarro.com",
    "variantLabel": "Colour",
    "variants": [],
-   "availability": "available"
+   "availability": "sold_out"
   },
   {
    "id": 12,
@@ -1572,7 +1573,7 @@
    "retailer": "us.sabre-paris.com",
    "variantLabel": "Finish",
    "variants": [],
-   "availability": "available"
+   "availability": "sold_out"
   },
   {
    "id": 115,
