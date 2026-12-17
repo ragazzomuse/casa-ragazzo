@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "count": 102,
   "items": [
     {
@@ -568,7 +568,7 @@
       "retailer": "scuffers.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "available"
     },
     {
       "id": 33,
@@ -931,7 +931,7 @@
     },
     {
       "id": 71,
-      "brand": "N\u00e9cessaire",
+      "brand": "Nécessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1465,7 +1465,7 @@
     },
     {
       "id": 108,
-      "brand": "\u00daCH\u00c8",
+      "brand": "ÚCHÈ",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1513,7 +1513,7 @@
     },
     {
       "id": 111,
-      "brand": "Mani\u00e8re De Voir",
+      "brand": "Manière De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
