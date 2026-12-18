@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "count": 102,
  "items": [
   {
@@ -163,7 +163,7 @@
    "id": 30,
    "brand": "Diesel",
    "title": "T-Urho Tank Top - Navy",
-   "price": 96,
+   "price": 90,
    "currency": "USD",
    "size": "Small",
    "category": "Clothing",
@@ -429,7 +429,8 @@
    "url": "https://oneofthesedays.com/products/an-american-original-long-sleeve-t-shirt-bone",
    "retailer": "oneofthesedays.com",
    "variantLabel": "Colour",
-   "variants": []
+   "variants": [],
+   "availability": "sold_out"
   },
   {
    "id": 21,
@@ -505,7 +506,8 @@
    "url": "https://www.prada.com/us/en/p/prada-cleo-printed-calf-hair-shoulder-bag/1BC312_2ZVG_F0G3Z_V_OOO",
    "retailer": "prada.com",
    "variantLabel": "Colour",
-   "variants": []
+   "variants": [],
+   "availability": "sold_out"
   },
   {
    "id": 28,
@@ -1044,7 +1046,7 @@
     },
     {
      "label": "Fawn",
-     "price": 48,
+     "price": 42,
      "images": [
       "https://img.abercrombie.com/is/image/anf/KIC_134-26000-00179-400_prod1?wid=1500&hei=1929"
      ]
@@ -1382,7 +1384,7 @@
    "id": 99,
    "brand": "Maison Margiela",
    "title": "Zip Jacket - Brown",
-   "price": 993,
+   "price": 1033,
    "currency": "USD",
    "size": "46/S",
    "category": "Clothing",
