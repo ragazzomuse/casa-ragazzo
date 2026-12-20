@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "count": 102,
  "items": [
   {
@@ -47,7 +47,7 @@
    "retailer": "birkenstock.com",
    "variantLabel": "Colour",
    "variants": [],
-   "availability": "sold_out"
+   "availability": "available"
   },
   {
    "id": 47,
@@ -329,7 +329,7 @@
    "id": 16,
    "brand": "Krys Vinczi",
    "title": "Blueprint Knit T-Shirt",
-   "price": 140,
+   "price": 138,
    "currency": "USD",
    "size": "Small",
    "category": "Clothing",
@@ -338,7 +338,8 @@
    "url": "https://shop.krysvinczi.com/products/blueprint-knit-t-shirt",
    "retailer": "shop.krysvinczi.com",
    "variantLabel": "Colour",
-   "variants": []
+   "variants": [],
+   "availability": "sold_out"
   },
   {
    "id": 9,
@@ -742,7 +743,8 @@
    "url": "https://www.ssense.com/en-us/men/product/satisfy/blue-peaceshell-unlined-shorts/18886511",
    "retailer": "ssense.com",
    "variantLabel": "Colour",
-   "variants": []
+   "variants": [],
+   "availability": "sold_out"
   },
   {
    "id": 55,
@@ -1596,7 +1598,7 @@
    "id": 117,
    "brand": "Krys Vinczi",
    "title": "Community Muscle Top",
-   "price": 85,
+   "price": 84,
    "currency": "USD",
    "size": "XS",
    "category": "Clothing",
@@ -1612,7 +1614,7 @@
    "id": 118,
    "brand": "Krys Vinczi",
    "title": "Eisgrau Knit Tank Top",
-   "price": 115,
+   "price": 114,
    "currency": "USD",
    "size": "S",
    "category": "Clothing",
@@ -1628,7 +1630,7 @@
    "id": 119,
    "brand": "Krys Vinczi",
    "title": "Elite Sport T-Shirt",
-   "price": 115,
+   "price": 114,
    "currency": "USD",
    "size": "XS",
    "category": "Clothing",
@@ -1644,7 +1646,7 @@
    "id": 120,
    "brand": "Krys Vinczi",
    "title": "Grafitti Denim Jacket",
-   "price": 218,
+   "price": 216,
    "currency": "USD",
    "size": "XS",
    "category": "Clothing",
