@@ -34,22 +34,6 @@
       "availability": "available"
     },
     {
-      "id": 17,
-      "brand": "Birkenstock",
-      "title": "Boston Suede Leather - Snake Oyster",
-      "price": 116.21,
-      "currency": "USD",
-      "size": "Regular 8-8.5",
-      "category": "Footwear",
-      "subcategory": "Loafers & Mules",
-      "image": "https://www.birkenstock.com/dw/image/v2/BLZD_PRD/on/demandware.static/-/Sites-master-catalog-amer/default/dw9faef9ab/1033121/1033121.jpg?sw=2000&sh=2000&sm=fit&q=90",
-      "url": "https://www.birkenstock.com/us/boston-suede-leather/bostonrivet-suedeprint-suedeleather-S005628-eva-w_12429.html",
-      "retailer": "birkenstock.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available"
-    },
-    {
       "id": 47,
       "brand": "Blomus",
       "title": "Basic Dessert Bowl",
@@ -115,21 +99,6 @@
       "variants": []
     },
     {
-      "id": 14,
-      "brand": "Celine",
-      "title": "Runner Sunglasses in Injected Nylon - Revo Blue",
-      "price": 510,
-      "currency": "USD",
-      "size": "",
-      "category": "Accessories",
-      "subcategory": "Eyewear",
-      "image": "https://image.celine.com/asset/cf72df88-8271-4c72-82b6-309c19960493/4S364CPIB-05RB_1_FW26_M_V1.jpg?V2&im=Resize=(800)",
-      "url": "https://www.celine.com/en-us/men/sunglasses/new/runner-sunglasses-in-injected-nylon-4S364CPIB.05RB.html",
-      "retailer": "celine.com",
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
       "id": 15,
       "brand": "Crate & Barrel",
       "title": "One Dozen Egg Crate",
@@ -141,21 +110,6 @@
       "image": "https://cb.scene7.com/is/image/Crate/EggCrateOneDozenSSF21?wid=2000&hei=2000",
       "url": "https://www.crateandbarrel.com/one-dozen-egg-crate/s603306",
       "retailer": "crateandbarrel.com",
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": 27,
-      "brand": "Diesel",
-      "title": "D-Frido Western Ankle Boots in Leather and Denim - Blue",
-      "price": 795,
-      "currency": "USD",
-      "size": "8.5",
-      "category": "Footwear",
-      "subcategory": "Boots",
-      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw91db2275/images/large/Y04068_P7912_H0A27_F.jpg",
-      "url": "https://diesel.com/en-us/boots/d-frido-30-tr-blue/8055058828634.html",
-      "retailer": "diesel.com",
       "variantLabel": "Colour",
       "variants": []
     },
@@ -934,7 +888,7 @@
     },
     {
       "id": 71,
-      "brand": "N\u00e9cessaire",
+      "brand": "Nécessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1468,7 +1422,7 @@
     },
     {
       "id": 108,
-      "brand": "\u00daCH\u00c8",
+      "brand": "ÚCHÈ",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1516,7 +1470,7 @@
     },
     {
       "id": 111,
-      "brand": "Mani\u00e8re De Voir",
+      "brand": "Manière De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1683,43 +1637,20 @@
       "size": "XS",
       "category": "Clothing",
       "subcategory": "Tees",
-      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_93R_I.jpg",
-      "url": "https://diesel.com/en-us/tshirts/t-nots-ls-grey/A252980EFBF93R.html",
+      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_1AY_I.jpg",
+      "url": "https://diesel.com/en-us/tshirts/t-nots-ls-white/A252980EFBF1AY.html",
       "retailer": "diesel.com",
       "variantLabel": "Colour",
       "variants": [
         {
-          "label": "Dark Grey",
-          "price": 175,
-          "images": [
-            "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_93R_I.jpg"
-          ]
-        },
-        {
           "label": "White",
-          "price": 175,
           "images": [
             "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/images/large/A25298_0EFBF_1AY_I.jpg"
-          ]
+          ],
+          "price": 175
         }
       ],
       "availability": "available"
-    },
-    {
-      "id": 123,
-      "brand": "Diesel",
-      "title": "Relaxed Jeans 1980 D-Eeper - Medium Blue",
-      "price": 510,
-      "currency": "USD",
-      "size": "28x32",
-      "category": "Clothing",
-      "subcategory": "Bottoms",
-      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwf2f3fddd/images/large/A15795_068YM_01_I.jpg",
-      "url": "https://diesel.com/en-us/relaxed/relaxed-jeans-1980-d-eeper-068ym-blue/A15795068YM01.html",
-      "retailer": "diesel.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "sold_out"
     },
     {
       "id": 124,
