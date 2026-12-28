@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "count": 103,
   "items": [
     {
@@ -704,7 +704,7 @@
       "id": 55,
       "brand": "Jean Paul Gaultier",
       "title": "Beige 'The Face' T-shirt",
-      "price": 242,
+      "price": 270,
       "currency": "USD",
       "size": "XS & S",
       "category": "Clothing",
@@ -888,7 +888,7 @@
     },
     {
       "id": 71,
-      "brand": "Nécessaire",
+      "brand": "N\u00e9cessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1080,7 +1080,7 @@
       "id": 83,
       "brand": "Polo Ralph Lauren",
       "title": "Relaxed Fit Big Pony Sweatshirt - Polo Black",
-      "price": 99.99,
+      "price": 139.99,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
@@ -1422,7 +1422,7 @@
     },
     {
       "id": 108,
-      "brand": "ÚCHÈ",
+      "brand": "\u00daCH\u00c8",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1470,7 +1470,7 @@
     },
     {
       "id": 111,
-      "brand": "Manière De Voir",
+      "brand": "Mani\u00e8re De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1578,7 +1578,7 @@
       "retailer": "shop.krysvinczi.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "available"
+      "availability": "sold_out"
     },
     {
       "id": 119,
