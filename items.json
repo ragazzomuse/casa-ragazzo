@@ -249,21 +249,6 @@
       ]
     },
     {
-      "id": 39,
-      "brand": "Gucci",
-      "title": "Jackie 1961 Medium Shoulder Bag - Black Hand-Treated Leather",
-      "price": 3450,
-      "currency": "USD",
-      "size": "Medium",
-      "category": "Bags",
-      "subcategory": "Shoulder Bags",
-      "image": "https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1773908109/863136_AAGFZ_1000_001_095_0049_Light-gucci-jackie-1961-medium-shoulder-bag.jpg",
-      "url": "https://www.gucci.com/us/en/pr/women/handbags/shoulder-bags-for-women/half-moon-bags-for-women/gucci-jackie-1961-medium-shoulder-bag-p-863136AAGFZ1000",
-      "retailer": "gucci.com",
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
       "id": 20,
       "brand": "Kartik Research",
       "title": "Glasswork Denim Trouser",
@@ -888,7 +873,7 @@
     },
     {
       "id": 71,
-      "brand": "N\u00e9cessaire",
+      "brand": "Nécessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1422,7 +1407,7 @@
     },
     {
       "id": 108,
-      "brand": "\u00daCH\u00c8",
+      "brand": "ÚCHÈ",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1470,7 +1455,7 @@
     },
     {
       "id": 111,
-      "brand": "Mani\u00e8re De Voir",
+      "brand": "Manière De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
