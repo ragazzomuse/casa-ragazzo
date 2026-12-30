@@ -1785,6 +1785,21 @@
       "retailer": "shop.doublet-jp.com",
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": 137,
+      "brand": "Doublet",
+      "title": "Graphic-Print Cotton Hoodie - Flamingo Pink",
+      "price": 620,
+      "currency": "USD",
+      "size": "XS",
+      "category": "Clothing",
+      "subcategory": "Sweatshirts",
+      "image": "https://cdn-images.farfetch-contents.com/23/01/61/30/23016130_53239837_1000.jpg",
+      "url": "https://www.farfetch.com/shopping/men/doublet-graphic-print-cotton-hoodie-item-23016130.aspx",
+      "retailer": "farfetch.com",
+      "variantLabel": "Colour",
+      "variants": []
     }
   ]
 }
