@@ -822,24 +822,6 @@
       "availability": "available"
     },
     {
-      "id": 66,
-      "brand": "PLEASURES",
-      "title": "Studded Belt - Brown",
-      "price": 94,
-      "currency": "USD",
-      "size": "S/M",
-      "category": "Accessories",
-      "subcategory": "Belts",
-      "image": "https://cdn.shopify.com/s/files/1/0879/6548/files/BROWN.STUDDEDBELT.01_bf1c6083-a7d3-4be4-b086-93f13b8df1d6.jpg?v=1789078301",
-      "url": "https://pleasuresnow.com/products/pleasures-pleasures-studded-belt-brown-f26?variant=45394229886999",
-      "retailer": "pleasuresnow.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available",
-      "altUrl": "https://www.nordstrom.com/s/pleasures-studded-belt/9115488",
-      "altRetailer": "nordstrom.com"
-    },
-    {
       "id": 67,
       "brand": "Ariat",
       "title": "Sundown Belt - Saddle Brown",
@@ -992,22 +974,6 @@
           ]
         }
       ],
-      "availability": "available"
-    },
-    {
-      "id": 79,
-      "brand": "MANGO",
-      "title": "x Fantastic Man Yes Graphic Sweatshirt - Medium Heather Grey",
-      "price": 69.99,
-      "currency": "USD",
-      "size": "S",
-      "category": "Clothing",
-      "subcategory": "Sweatshirts",
-      "image": "https://n.nordstrommedia.com/it/3a020aa5-f463-463f-8036-2d00e400af32.jpeg?w=1200&h=1800&crop=pad",
-      "url": "https://www.nordstrom.com/s/x-fantastic-man-yes-graphic-sweatshirt/9056755?origin=keywordsearch-personalizedsort&breadcrumb=Home%2FAll+Results&color=44444GKRSC",
-      "retailer": "nordstrom.com",
-      "variantLabel": "Colour",
-      "variants": [],
       "availability": "available"
     },
     {
@@ -1366,23 +1332,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0991/4784/1850/files/diptyque-eucalyptusclassiccandle-EU2-front.webp?v=1781571444&width=1200",
       "url": "https://us.diptyqueparis.com/en-us/products/classic-candle-eucalyptus-eu2",
       "retailer": "us.diptyqueparis.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available",
-      "imageContain": true
-    },
-    {
-      "id": 106,
-      "brand": "Hudson Jeans",
-      "title": "Rylan Relaxed Straight Leg Jeans - Crestview",
-      "price": 245,
-      "currency": "USD",
-      "size": "28",
-      "category": "Clothing",
-      "subcategory": "Bottoms",
-      "image": "https://n.nordstrommedia.com/it/4601f26b-c215-49dc-9756-a9e102fb52f8.jpeg?w=1200&h=1800",
-      "url": "https://www.nordstrom.com/s/rylan-relaxed-straight-leg-jeans-crestview/9218411?color=44444G2KEH&size=28",
-      "retailer": "nordstrom.com",
       "variantLabel": "Colour",
       "variants": [],
       "availability": "available",
