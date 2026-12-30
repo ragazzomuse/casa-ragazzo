@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "count": 103,
   "items": [
     {
@@ -1745,6 +1745,21 @@
       "image": "https://cdn.shopify.com/s/files/1/0945/4144/7471/files/LR_Sinking_Clock_1_d238ce89-14ad-4943-8084-b22f1fb72048.png?v=1776134795",
       "url": "https://timesculptures.org/products/sinking-clock",
       "retailer": "timesculptures.org",
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": 131,
+      "brand": "Camper",
+      "title": "Pelotas Ariel Low Top Sneaker - Vintage Bronze",
+      "price": 260,
+      "currency": "USD",
+      "size": "41",
+      "category": "Footwear",
+      "subcategory": "Sneakers",
+      "image": "https://n.nordstrommedia.com/it/64123807-c497-4676-8354-0f53562f8ca5.jpeg?w=1950&h=2925&crop=pad&trim=color",
+      "url": "https://www.nordstrom.com/s/pelotas-ariel-low-top-sneaker-men/7966392?color=44444FZ7C6&size=8%20US%20%2F%2041%20EU",
+      "retailer": "nordstrom.com",
       "variantLabel": "Colour",
       "variants": []
     }
