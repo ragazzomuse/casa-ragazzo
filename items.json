@@ -1711,6 +1711,21 @@
       "retailer": "nordstrom.com",
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": 132,
+      "brand": "Balenciaga",
+      "title": "Le City Magnet Card Holder - Black",
+      "price": 310,
+      "currency": "USD",
+      "size": "",
+      "category": "Accessories",
+      "subcategory": "Wallets & Small Goods",
+      "image": "https://images.bloomingdalesassets.com/is/image/BLM/products/4/optimized/16452194_fpx.tif?wid=1200&fmt=jpeg&qlt=85,0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "url": "https://www.bloomingdales.com/shop/product/balenciaga-le-city-magnet-card-holder?ID=6262494&upc_ID=9788593&Quantity=1&seqNo=3&EXTRA_PARAMETER=BAG&pickInStore=false&sameDay=false&swatchColor=Black",
+      "retailer": "bloomingdales.com",
+      "variantLabel": "Colour",
+      "variants": []
     }
   ]
 }
