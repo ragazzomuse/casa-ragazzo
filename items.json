@@ -1710,6 +1710,21 @@
       "retailer": "bloomingdales.com",
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": 133,
+      "brand": "Smeg",
+      "title": "Clima 500 ml Bottle - Cream",
+      "price": 111,
+      "currency": "USD",
+      "size": "",
+      "category": "Home",
+      "subcategory": "Kitchen & Dining",
+      "image": "https://cdn-images.farfetch-contents.com/33/38/56/24/33385624_64224655_1000.jpg",
+      "url": "https://www.farfetch.com/shopping/women/smeg-clima-500-ml-bottle-item-33385624.aspx",
+      "retailer": "farfetch.com",
+      "variantLabel": "Colour",
+      "variants": []
     }
   ]
 }
