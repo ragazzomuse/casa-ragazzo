@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "count": 103,
   "items": [
     {
@@ -1290,7 +1290,7 @@
       "id": 99,
       "brand": "Maison Margiela",
       "title": "Zip Jacket - Brown",
-      "price": 993,
+      "price": 983,
       "currency": "USD",
       "size": "46/S",
       "category": "Clothing",
@@ -1769,13 +1769,14 @@
       "url": "https://shop.doublet-jp.com/en/collections/accessory/products/spray-can-water-bottle-small-1",
       "retailer": "shop.doublet-jp.com",
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [],
+      "availability": "sold_out"
     },
     {
       "id": 137,
       "brand": "Doublet",
       "title": "Graphic-Print Cotton Hoodie - Flamingo Pink",
-      "price": 620,
+      "price": 614,
       "currency": "USD",
       "size": "XS",
       "category": "Clothing",
