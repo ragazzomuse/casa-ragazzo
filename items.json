@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "count": 103,
   "items": [
     {
@@ -855,7 +855,7 @@
     },
     {
       "id": 71,
-      "brand": "Nécessaire",
+      "brand": "N\u00e9cessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -905,7 +905,7 @@
       "id": 75,
       "brand": "Marni",
       "title": "White & Brown Fussbett Sabot Slip-on Loafers",
-      "price": 478,
+      "price": 454,
       "currency": "USD",
       "size": "41",
       "category": "Footwear",
@@ -1356,7 +1356,7 @@
     },
     {
       "id": 108,
-      "brand": "ÚCHÈ",
+      "brand": "\u00daCH\u00c8",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1404,7 +1404,7 @@
     },
     {
       "id": 111,
-      "brand": "Manière De Voir",
+      "brand": "Mani\u00e8re De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1422,7 +1422,7 @@
       "id": 112,
       "brand": "Balenciaga",
       "title": "x Under Armour Logo-Embroidered Hoodie - Black",
-      "price": 891,
+      "price": 882,
       "currency": "USD",
       "size": "S",
       "category": "Clothing",
@@ -1616,7 +1616,7 @@
       "retailer": "diesel.com",
       "variantLabel": "Colour",
       "variants": [],
-      "availability": "sold_out"
+      "availability": "available"
     },
     {
       "id": 127,
@@ -1745,7 +1745,7 @@
       "id": 135,
       "brand": "Doublet",
       "title": "Medium Paper-Wrapped Water Bottle - Beige",
-      "price": 114,
+      "price": 113,
       "currency": "USD",
       "size": "",
       "category": "Home",
@@ -1791,7 +1791,7 @@
       "id": 139,
       "brand": "24Bottles",
       "title": "Face Graphic Travel Bottle - Light Yellow",
-      "price": 97,
+      "price": 96,
       "currency": "USD",
       "size": "",
       "category": "Home",
