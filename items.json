@@ -855,7 +855,7 @@
     },
     {
       "id": 71,
-      "brand": "N\u00e9cessaire",
+      "brand": "Nécessaire",
       "title": "The Body Essentials (3-Step) - Eucalyptus",
       "price": 115,
       "currency": "USD",
@@ -1223,22 +1223,6 @@
       "availability": "available"
     },
     {
-      "id": 95,
-      "brand": "A24",
-      "title": "Texas!",
-      "price": 50,
-      "currency": "USD",
-      "size": "",
-      "category": "Other",
-      "subcategory": "Books & Media",
-      "image": "https://cdn.shopify.com/s/files/1/0023/3789/8540/files/20220812_A24_Florida_book_24751x1gray.jpg?v=1761005047&width=1200",
-      "url": "https://shop.a24films.com/products/texas",
-      "retailer": "shop.a24films.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available"
-    },
-    {
       "id": 96,
       "brand": "Telfar",
       "title": "Leopard Baby T - Brown",
@@ -1356,7 +1340,7 @@
     },
     {
       "id": 108,
-      "brand": "\u00daCH\u00c8",
+      "brand": "ÚCHÈ",
       "title": "Cowrie Shell Embellished Tank Top - White",
       "price": 190,
       "currency": "USD",
@@ -1404,7 +1388,7 @@
     },
     {
       "id": 111,
-      "brand": "Mani\u00e8re De Voir",
+      "brand": "Manière De Voir",
       "title": "David Plush Cable Embossed Jacket - Brown",
       "price": 445,
       "currency": "USD",
@@ -1601,22 +1585,6 @@
       "variantLabel": "Colour",
       "variants": [],
       "availability": "sold_out"
-    },
-    {
-      "id": 126,
-      "brand": "Diesel",
-      "title": "W-Victor Shaggy Winter Jacket - Medium Blue",
-      "price": 417,
-      "currency": "USD",
-      "size": "S",
-      "category": "Clothing",
-      "subcategory": "Outerwear",
-      "image": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw82cba76d/images/large/A22786_0SIBR_81E_I.jpg",
-      "url": "https://diesel.com/en-us/outerwear-%26-jackets/w-victor-blue/A227860SIBR81E.html",
-      "retailer": "diesel.com",
-      "variantLabel": "Colour",
-      "variants": [],
-      "availability": "available"
     },
     {
       "id": 127,
